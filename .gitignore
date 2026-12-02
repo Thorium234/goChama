@@ -1,0 +1,17 @@
+# Local runtime configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Compiled binaries and test artifacts
+*.exe
+/chamacore
+*.test
+coverage.out
+*.prof
+/dist/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
